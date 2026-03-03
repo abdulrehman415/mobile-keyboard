@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Keyboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>AI Keyboard</h1>
+      <p class="subtitle">Type one command and let OpenAI generate long, polished text.</p>
+
+      <label for="apiKey">OpenAI API Key</label>
+      <input id="apiKey" type="password" placeholder="sk-..." autocomplete="off" />
+
+      <label for="model">Model</label>
+      <input id="model" type="text" value="gpt-4.1-mini" />
+
+      <label for="prompt">One command</label>
+      <textarea id="prompt" rows="4" placeholder="Example: Write a long professional email requesting a project timeline update."></textarea>
+
+      <button id="generateBtn">Generate long sentence</button>
+      <p id="status" role="status" aria-live="polite"></p>
+
+      <label for="output">Generated text</label>
+      <textarea id="output" rows="10" readonly></textarea>
+
+      <div class="row">
+        <button id="copyBtn" class="secondary">Copy output</button>
+        <button id="clearBtn" class="secondary">Clear</button>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
